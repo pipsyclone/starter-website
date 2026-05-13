@@ -1,7 +1,8 @@
 @extends('layouts.errors')
 
-@section('title', '500 - Terjadi Kesalahan')
-@section('robots', 'noindex, nofollow')
+@section('title', config('seo.500.title'))
+@section('meta_description', config('seo.500.meta_description'))
+@section('robots', config('seo.500.robots'))
 
 @section('content')
 <div class="text-center max-w-md">

@@ -1,7 +1,8 @@
 @extends('layouts.errors')
 
-@section('title', '503 - Sedang Maintenance')
-@section('robots', 'noindex, nofollow')
+@section('title', config('seo.503.title'))
+@section('meta_description', config('seo.503.meta_description'))
+@section('robots', config('seo.503.robots'))
 
 @section('content')
 <div class="text-center max-w-md">

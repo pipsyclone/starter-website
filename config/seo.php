@@ -26,7 +26,7 @@ return [
     */
     'publisher' => [
         'name' => env('SEO_PUBLISHER_NAME', 'Nama Instansi / Perusahaan'),
-        'url' => env('SEO_PUBLISHER_URL', 'https://github.com/your-username/learn-landing-page'),
+        'url' => env('SEO_PUBLISHER_URL', 'https://your-website.com'),
         'logo' => '/images/icons/icon-512x512.png',
     ],
 
@@ -36,7 +36,7 @@ return [
     |--------------------------------------------------------------------------
     */
     'landing' => [
-        'title' => 'LearnLanding - Buat Landing Page SEO Friendly',
+        'title' => 'Learn Landing - Buat Landing Page SEO Friendly',
         'meta_description' => 'Starter kit landing page SEO friendly dengan Laravel, Tailwind CSS, Livewire, dan Alpine.js. Siap pakai untuk belajar dan produksi.',
         'meta_keywords' => 'landing page, laravel, tailwind css, seo friendly, livewire',
         'robots' => 'index, follow',
@@ -74,6 +74,16 @@ return [
     '404' => [
         'title' => '404 - Halaman Tidak Ditemukan',
         'meta_description' => 'Mohon maaf halaman yang anda cari tidak ditemukan.',
+        'robots' => 'noindex, nofollow',
+    ],
+    '500' => [
+        'title' => '500 - Terjadi Kesalahan',
+        'meta_description' => 'Server sedang dalam kesalahan yang tidak terduga.',
+        'robots' => 'noindex, nofollow',
+    ],
+    '503' => [
+        'title' => '503 - Server Sedang Dalam Perawatan',
+        'meta_description' => 'Server sedang dalam perbaikan.',
         'robots' => 'noindex, nofollow',
     ],
 
